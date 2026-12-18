@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="Dheeraj Donepudi — Security engineer, researcher and builder. A cinematic orbital illustration.">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".53" stop-color="#f2f7ff"/><stop offset="1" stop-color="#dce6ff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#6bb6ff" stop-opacity=".6"/><stop offset="1" stop-color="#6bb6ff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="planet" x1=".12" y1=".05" x2=".85" y2="1"><stop stop-color="#8bc7ff"/><stop offset=".4" stop-color="#3d6dc6"/><stop offset=".8" stop-color="#1b285e"/><stop offset="1" stop-color="#080e2a"/></linearGradient>
+ <linearGradient id="warm" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffb984"/><stop offset=".55" stop-color="#ff776e"/><stop offset="1" stop-color="#917cff"/></linearGradient>
+ <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102143"/><stop offset="1" stop-color="#384f7a"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="17"/></filter>
+ <filter id="drop"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#263d81" flood-opacity=".25"/></filter>
+ <clipPath id="disc"><circle cx="990" cy="272" r="261"/></clipPath>
+</defs>
+<style>
+ .float{animation:float 6s ease-in-out infinite;transform-origin:990px 140px}
+ .orbit{animation:orbit 30s linear infinite;transform-origin:990px 272px}
+ .pulse{animation:pulse 4.2s ease-in-out infinite}
+ .star{animation:blink 3s ease-in-out infinite}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{opacity:.56}50%{opacity:1}}
+ @keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="500" rx="24" fill="url(#sky)"/>
+<path d="M0 396C198 350 310 412 479 465L0 500Z" fill="#e7f0ff" opacity=".9"/>
+<circle cx="996" cy="256" r="352" fill="url(#glow)" class="pulse"/>
+<g opacity=".65" fill="#6f91c9"><circle cx="697" cy="73" r="2"/><circle cx="778" cy="179" r="2"/><circle cx="825" cy="59" r="2.5"/><circle cx="1127" cy="62" r="2"/><circle cx="1146" cy="413" r="2.5"/><circle cx="696" cy="399" r="1.8"/><circle cx="770" cy="458" r="2"/><circle cx="1087" cy="467" r="2"/></g>
+<g class="star" stroke="#95b6e5" stroke-width="2" stroke-linecap="round"><path d="M744 110v12m-6-6h12"/><path d="M1162 163v14m-7-7h14"/><path d="M717 329v10m-5-5h10"/></g>
+<ellipse cx="990" cy="272" rx="348" ry="100" fill="none" stroke="#8db7e7" stroke-width="2" transform="rotate(-27 990 272)" opacity=".5"/>
+<ellipse cx="990" cy="272" rx="327" ry="84" fill="none" stroke="#f2a99e" stroke-width="3" transform="rotate(24 990 272)" opacity=".66"/>
+<circle cx="990" cy="272" r="261" fill="url(#planet)" filter="url(#drop)"/>
+<g clip-path="url(#disc)">
+ <path d="M706 214C837 109 943 192 1077 100C1155 50 1224 92 1281 129L1281-5H706Z" fill="#d8f4ff" opacity=".14"/>
+ <path d="M743 299C879 202 1036 295 1175 170C1258 97 1316 151 1341 187" stroke="#adc8f9" stroke-width="56" opacity=".14" fill="none"/>
+ <path d="M722 341C856 271 955 368 1094 265C1190 194 1275 222 1358 166" stroke="#b1c7fa" stroke-width="25" opacity=".18" fill="none"/>
+ <path d="M785 412C945 327 1108 411 1270 286" stroke="#fda8a4" stroke-width="20" opacity=".23" fill="none"/>
+ <ellipse cx="1025" cy="444" rx="250" ry="139" fill="#111b4a" opacity=".48"/>
+</g>
+<path d="M752 134C843 20 1047-18 1157 121" fill="none" stroke="url(#warm)" stroke-width="6" stroke-linecap="round" opacity=".83" class="pulse"/>
+<g class="float" filter="url(#drop)" transform="translate(987 136)">
+ <path d="M-79 10L-19-15L4-20L58-7L90 13L40 10L13 28L-12 27L-35 11Z" fill="#17264e" stroke="#c4e4ff" stroke-width="2"/>
+ <path d="M-73 11L-24-12L-18 19L-38 14ZM21-18L60-6L76 11L34 9Z" fill="#7c97ff" opacity=".9"/>
+ <path d="M-9-17L16-17L28 10L5 24L-18 9Z" fill="#c5e9ff"/>
+ <path d="M-9 24L5 34L18 24" fill="none" stroke="#fbaea6" stroke-width="4"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="url(#ink)">
+ <rect x="70" y="67" width="252" height="34" rx="17" fill="#e7efff" stroke="#cbdaf6"/>
+ <circle cx="88" cy="84" r="5" fill="#5c78ed"/><text x="103" y="89" font-size="13" font-weight="700" letter-spacing="2">ENGINEER • RESEARCHER</text>
+ <text x="68" y="194" font-size="78" font-weight="800" letter-spacing="-3">DHEERAJ</text>
+ <text x="68" y="278" font-size="78" font-weight="800" letter-spacing="-3">DONEPUDI</text>
+ <text x="72" y="328" font-size="22" font-weight="600" fill="#4e6a9a">Building security for what comes next.</text>
+ <text x="72" y="367" font-size="16" fill="#647997">Offensive security  /  AI security  /  Security engineering</text>
+ <rect x="70" y="412" width="266" height="42" rx="21" fill="#142648"/>
+ <text x="92" y="439" font-size="14" font-weight="700" fill="#fff" letter-spacing="1.5">EXPLORE MY WORK  ↗</text>
+ <text x="351" y="438" font-size="13" fill="#7188af" letter-spacing="1">EST. 2025   •   INDIA</text>
+</g>
+</svg>
