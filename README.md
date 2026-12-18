@@ -1,205 +1,170 @@
 <div align="center">
 
 <a href="https://dheerajportifolio.vercel.app/">
-  <img src="./assets/orbit-hero.svg" width="100%" alt="Dheeraj Donepudi — engineer, security researcher and builder, illustrated with an animated orbital scene" />
+  <img src="./assets/expedition-hero.svg" width="100%" alt="Dheeraj Donepudi — Discover. Defend. Engineer. An original golden-hour wildlife expedition scene with sandstone ruins." />
 </a>
 
 <br/>
 
 **Cybersecurity Engineer in Progress · Security Researcher · Open-Source Builder**
 
-*I explore how systems break, how defenders detect it, and how to engineer more resilient software.*
+I explore complex systems, build security tools, and turn research into practical engineering.
+
+<a href="https://dheerajportifolio.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-8E4D29?style=for-the-badge&logo=vercel&logoColor=F8EAD2" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/dheeraj-donepudi-320145276/"><img src="https://img.shields.io/badge/CONNECT-394B35?style=for-the-badge&logo=linkedin&logoColor=F8EAD2" alt="LinkedIn"/></a>
+<a href="https://github.com/dheerajdonepudi14?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_CODE-4F3525?style=for-the-badge&logo=github&logoColor=F8EAD2" alt="Repositories"/></a>
 
 <br/>
 
-<a href="https://dheerajportifolio.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-243B70?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio"/></a>
-<a href="https://www.linkedin.com/in/dheeraj-donepudi-320145276/"><img src="https://img.shields.io/badge/LET'S_CONNECT-476DB7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/dheerajdonepudi14?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_CODE-8297D7?style=for-the-badge&logo=github&logoColor=white" alt="Explore code"/></a>
+[Selected work](#selected-work) &nbsp;·&nbsp; [Toolkit](#the-toolkit) &nbsp;·&nbsp; [Experience](#experience--learning) &nbsp;·&nbsp; [Activity](#github-activity)
 
 </div>
 
 <br/>
 
-<div align="center">
-  <a href="#selected-work">SELECTED WORK</a> &nbsp;·&nbsp;
-  <a href="#the-toolkit">THE TOOLKIT</a> &nbsp;·&nbsp;
-  <a href="#experience--learning">EXPERIENCE</a> &nbsp;·&nbsp;
-  <a href="#find-me-online">CONNECT</a>
-</div>
+## About me
 
-<br/>
+I’m **Dheeraj Donepudi**, a cybersecurity practitioner and software builder from India. My work spans authorized penetration testing, security automation, SOC and detection engineering, and emerging AI-agent security research.
 
-<img src="./assets/focus-strip.svg" width="100%" alt="Offensive security and detection engineering focus areas"/>
+I completed my **B.Tech in Computer Science & Engineering at VVIT** and am pursuing an **M.Tech in Digital Forensics & Cyber Security at KL University**. Previously, I worked as a **Cyber Security Intern at Hacker School / Cartel Software** from August 2025 to February 2026.
 
-## 01 / A little about me
+My approach: understand the system, validate findings with evidence, and engineer measurable improvements.
 
-I’m **Dheeraj Donepudi**, a cybersecurity practitioner and software builder based in India. I work across **penetration testing, security automation, detection engineering, and emerging AI-agent security**.
+<img src="./assets/expedition-map.svg" width="100%" alt="Expedition field map connecting authorized web and network assessment, SOC and detection, security engineering, and AI security research"/>
 
-I completed a **B.Tech in Computer Science** at VVIT and am pursuing an **M.Tech in Digital Forensics & Cyber Security** at KL University. I previously worked as a **Cyber Security Intern at Hacker School / Cartel Software** (Aug 2025 – Feb 2026).
+## Selected work
 
-What interests me most is turning security concepts into **real, inspectable engineering projects** — from reconnaissance frameworks and SOC labs to Linux desktop security and malware analysis.
-
-> **My approach:** Understand the system. Build a hypothesis. Validate it with evidence. Make the fix measurable.
-
-## 02 / Selected work
-
-*These are actual repositories from this GitHub account. Project descriptions summarize their stated goals; they are not claims of production deployment or independent security certification.*
+Six public repositories from my security engineering and research journey.
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/dheerajdonepudi14/Capguard-os"><img src="./assets/expedition-capguard.svg" width="100%" alt="CAPGUARD OS: Endpoint and desktop security. Open project." /></a>
 
-### 🪐 [CAPGUARD OS](https://github.com/dheerajdonepudi14/Capguard-os)
-**Security-focused Linux desktop**
+**[CAPGUARD OS](https://github.com/dheerajdonepudi14/Capguard-os)**
 
-A Debian / KDE-based desktop security project exploring firewall controls, intrusion prevention, application isolation, privacy controls, and a unified security dashboard.
+A Debian/KDE-based desktop security project with Rust services, firewall controls, isolation, privacy tools and a centralized security dashboard.
 
 `Linux` `Rust` `nftables` `Desktop Security`
-
-[**Explore the project ↗**](https://github.com/dheerajdonepudi14/Capguard-os)
-
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/dheerajdonepudi14/AEGIS"><img src="./assets/expedition-aegis.svg" width="100%" alt="AEGIS: Web security research. Open project." /></a>
 
-### 🛡️ [AEGIS](https://github.com/dheerajdonepudi14/AEGIS)
-**Attack Surface & Security Intelligence Engine**
+**[AEGIS](https://github.com/dheerajdonepudi14/AEGIS)**
 
-An async-first, scope-aware web assessment framework with DNS/HTTP discovery, security-header checks, plugin support, scan history and reports.
+Attack Surface & Security Intelligence Engine — a modular, scope-aware assessment framework for authorized web research and lab environments.
 
-`Python` `Reconnaissance` `Web Security` `SQLite`
-
-[**Explore the project ↗**](https://github.com/dheerajdonepudi14/AEGIS)
-
+`Python` `Web Security` `SQLite`
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/dheerajdonepudi14/malware_detection"><img src="./assets/expedition-malware.svg" width="100%" alt="Malware AI: Machine-learning research. Open project." /></a>
 
-### 🧬 [Malware Detection](https://github.com/dheerajdonepudi14/malware_detection)
-**Machine learning meets malware analysis**
+**[Malware Detection](https://github.com/dheerajdonepudi14/malware_detection)**
 
-Research-oriented Windows executable classification using static PE features and machine learning, developed alongside an EDR-inspired application.
+Research-oriented Windows executable classification using static PE features and machine learning, alongside an EDR-inspired application.
 
 `Python` `Machine Learning` `PE Analysis` `Flask`
-
-[**Explore the project ↗**](https://github.com/dheerajdonepudi14/malware_detection)
-
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/dheerajdonepudi14/Real-Time-Soc-Lab-1-"><img src="./assets/expedition-soc.svg" width="100%" alt="Real-Time SOC: Detection and investigation. Open project." /></a>
 
-### 📡 [Real-Time SOC Lab](https://github.com/dheerajdonepudi14/Real-Time-Soc-Lab-1-)
-**Detection and monitoring practice**
+**[Real-Time SOC Lab](https://github.com/dheerajdonepudi14/Real-Time-Soc-Lab-1-)**
 
-An applied lab for developing fluency with event logs, security monitoring, alert investigation and incident-response workflows.
+Hands-on defensive lab for security monitoring, event logs, alert investigation and incident-response workflows.
 
-`SOC` `SIEM` `Log Analysis` `Detection`
-
-[**Explore the project ↗**](https://github.com/dheerajdonepudi14/Real-Time-Soc-Lab-1-)
-
+`SOC` `SIEM` `Log Analysis`
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/dheerajdonepudi14/Garuda-Recon-tool"><img src="./assets/expedition-garuda.svg" width="100%" alt="Garuda Recon: Open-source intelligence. Open project." /></a>
 
-### 🦅 [Garuda Recon](https://github.com/dheerajdonepudi14/Garuda-Recon-tool)
-**OSINT & reconnaissance tooling**
+**[Garuda Recon](https://github.com/dheerajdonepudi14/Garuda-Recon-tool)**
 
-An exploratory Python project for domain and email intelligence, recon workflows and security automation.
+Open-source intelligence project focused on domain and email intelligence, reconnaissance and security automation.
 
-`Python` `OSINT` `Recon` `Automation`
-
-[**Explore the project ↗**](https://github.com/dheerajdonepudi14/Garuda-Recon-tool)
-
+`Python` `OSINT` `Automation`
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/dheerajdonepudi14/Sudarshana-Chakra-Recon-Tool-"><img src="./assets/expedition-sudarshana.svg" width="100%" alt="Sudarshana: Recon and automation. Open project." /></a>
 
-### ⚡ [More experiments](https://github.com/dheerajdonepudi14?tab=repositories)
-**Security, engineering and prototypes**
+**[Sudarshana Chakra](https://github.com/dheerajdonepudi14/Sudarshana-Chakra-Recon-Tool-)**
 
-I also experiment with security labs, web applications, automation utilities and new approaches to controlling AI-agent actions.
+A Python reconnaissance and automation project exploring public information and security analysis workflows.
 
-`Research` `Engineering` `Prototyping` `Learning`
-
-[**See all repositories ↗**](https://github.com/dheerajdonepudi14?tab=repositories)
-
+`Python` `OSINT` `Research`
 </td>
 </tr>
 </table>
 
-## 03 / The toolkit
-
 <div align="center">
 
-**Languages & engineering**
+<a href="https://github.com/dheerajdonepudi14?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-795335?style=for-the-badge&logo=github&logoColor=F8EAD2" alt="View all repositories"/></a>
+
+</div>
+
+<sub>Project descriptions summarize their intended purposes; they do not imply independent security certification or production readiness.</sub>
+
+## The toolkit
+
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,bash,js,react,flask,nodejs,linux,docker,git,github&perline=10" alt="Python, Bash, JavaScript, React, Flask, Node.js, Linux, Docker, Git and GitHub"/>
 
 <br/><br/>
 
-**Security disciplines**
-
-<img src="https://img.shields.io/badge/Web%20Application%20Security-305C91?style=flat-square" alt="Web application security"/>
-<img src="https://img.shields.io/badge/Active%20Directory-456BB8?style=flat-square" alt="Active Directory"/>
-<img src="https://img.shields.io/badge/Threat%20Detection-587DCB?style=flat-square" alt="Threat detection"/>
-<img src="https://img.shields.io/badge/Security%20Automation-728BD5?style=flat-square" alt="Security automation"/>
-<img src="https://img.shields.io/badge/AI%20Security-947DD4?style=flat-square" alt="AI security"/>
+<img src="https://img.shields.io/badge/Web_%26_API_Security-80502E?style=flat-square&logoColor=white" alt="Web and API security"/>
+<img src="https://img.shields.io/badge/Active_Directory-5A6B45?style=flat-square" alt="Active Directory"/>
+<img src="https://img.shields.io/badge/Detection-9D643B?style=flat-square" alt="Detection"/>
+<img src="https://img.shields.io/badge/Automation-46533A?style=flat-square" alt="Security automation"/>
+<img src="https://img.shields.io/badge/AI_Security-916B42?style=flat-square" alt="AI security"/>
 
 </div>
 
-| Offensive security | Blue team & incident response | Engineering & research |
+| Offensive security | Defense & incident response | Engineering & research |
 | :--- | :--- | :--- |
 | Nmap · Burp Suite · OWASP ZAP | Splunk · IBM QRadar | Python · Bash · JavaScript |
-| Web & API assessment | Log analysis · SIEM | Flask · React · Docker |
+| Authorized web/API assessment | Log analysis · SIEM | Flask · React · Docker |
 | Network & AD lab practice | MITRE ATT&CK mapping | Linux · Security tooling |
 
-## 04 / Experience & learning
+## Experience & learning
 
-**Cyber Security Intern — Hacker School (Cartel Software Pvt. Ltd.)** `Aug 2025 – Feb 2026`
+| | |
+| :--- | :--- |
+| **Cyber Security Intern** <br/> Hacker School / Cartel Software | Aug 2025 – Feb 2026 <br/> Web VAPT, network analysis, security scanning, SOC/SIEM workflows, investigation exercises, scripting |
+| **M.Tech — Digital Forensics & Cyber Security** <br/> KL University | In progress |
+| **B.Tech — Computer Science & Engineering** <br/> VVIT | 2021 – 2025 |
+| **Certified Ethical Hacker (CEH)** <br/> EC-Council | Certification |
 
-Worked with web application VAPT, network analysis, security scanning, SOC/SIEM workflows, incident investigation exercises and Python/Bash scripting.
+**Current learning:** web/API security, Active Directory, detection engineering, and authorization boundaries for AI agents.
 
-**M.Tech — Digital Forensics & Cyber Security**, KL University `in progress`  
-**B.Tech — Computer Science & Engineering**, VVIT `2025`
+[![TryHackMe](https://img.shields.io/badge/TRYHACKME-LAB_PROFILE-6A4734?style=for-the-badge&logo=tryhackme&logoColor=F6DBAF)](https://tryhackme.com/p/dheerajdonepudi1)
+[![Hack The Box](https://img.shields.io/badge/HACK_THE_BOX-LAB_PROFILE-435339?style=for-the-badge&logo=hackthebox&logoColor=F6DBAF)](https://app.hackthebox.com/users/2435142)
 
-**Current areas of deeper study:** web/API penetration testing, Active Directory security, detection engineering and authorization boundaries for AI agents.
-
-**Certification:** CEH (Certified Ethical Hacker).
-
-## 05 / GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dheerajdonepudi14&show_icons=true&hide_border=true&theme=transparent&title_color=5b77c7&text_color=526784&icon_color=8c83d9" alt="GitHub profile statistics" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheerajdonepudi14&layout=compact&hide_border=true&theme=transparent&title_color=5b77c7&text_color=526784" alt="Top languages by public repository code" height="165"/>
-
-<br/>
-
-<sub>Stats are generated by third-party services and may occasionally be unavailable. Language counts reflect repositories, not overall proficiency.</sub>
-
-</div>
-
-## 06 / Find me online
+## GitHub activity
 
 <div align="center">
 
-**Want to explore a project, collaborate, or discuss a security engineering problem?**
+<img src="https://github-readme-stats.vercel.app/api?username=dheerajdonepudi14&show_icons=true&hide_border=true&bg_color=F7E9D2&title_color=6A3B24&text_color=4B3B2B&icon_color=9C6635" alt="GitHub profile statistics" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheerajdonepudi14&layout=compact&hide_border=true&bg_color=F7E9D2&title_color=6A3B24&text_color=4B3B2B" alt="Most represented languages in public repositories" height="165"/>
 
-[**Portfolio**](https://dheerajportifolio.vercel.app/) &nbsp; · &nbsp;
-[**LinkedIn**](https://www.linkedin.com/in/dheeraj-donepudi-320145276/) &nbsp; · &nbsp;
-[**GitHub**](https://github.com/dheerajdonepudi14) &nbsp; · &nbsp;
-[**TryHackMe**](https://tryhackme.com/p/dheerajdonepudi1) &nbsp; · &nbsp;
-[**Hack The Box**](https://app.hackthebox.com/users/2435142)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:dce6ff,50:90b5ef,100:7379c5&section=footer" alt="Soft blue wave footer" width="100%"/>
-
-<sub>Build with intention. Test with evidence. Keep learning.</sub>
+<sub>Statistics are generated by third-party services and may occasionally be unavailable. Language distribution is not a skill rating.</sub>
 
 </div>
 
-<!--
-GitHub profile READMEs support Markdown, images, and a limited subset of HTML.
-The orbital illustrations use SVG/CSS animation (with a reduced-motion fallback);
-interactive 3D/WebGL experiences belong on the linked standalone portfolio site.
--->
+## Find me online
+
+<div align="center">
+
+[**Portfolio**](https://dheerajportifolio.vercel.app/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/dheeraj-donepudi-320145276/) &nbsp;·&nbsp; [**GitHub**](https://github.com/dheerajdonepudi14)
+
+<br/>
+
+<img src="./assets/expedition-footer.svg" width="100%" alt="Keep exploring. Build with intention. Test with evidence."/>
+
+</div>
+
+<!-- Original wildlife/architecture artwork and expedition-inspired visual identity.
+SVG animations are decorative, with a reduced-motion fallback. No executable JavaScript. -->
