@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="185" viewBox="0 0 1200 185" role="img" aria-label="Security practice areas: offensive security, detection engineering, AI security and open source.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7faff"/><stop offset="1" stop-color="#e7efff"/></linearGradient><linearGradient id="accent"><stop stop-color="#ffb78b"/><stop offset="1" stop-color="#777fff"/></linearGradient></defs>
+<style>.beam{animation:beam 5s ease-in-out infinite alternate}@keyframes beam{from{opacity:.3}to{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1198" height="183" rx="20" fill="url(#bg)" stroke="#dce6f5"/>
+<path d="M38 139H1163" stroke="#d9e3f5" stroke-width="1"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#253a60">
+<g transform="translate(50 43)"><circle cx="30" cy="36" r="27" fill="#e0eaff"/><path d="M30 17l18 7v17c-3 9-11 14-18 17-9-4-16-9-18-17V24Z" stroke="#5474cf" stroke-width="3" fill="none"/><text x="75" y="29" font-size="20" font-weight="700">Offensive security</text><text x="75" y="57" font-size="14" fill="#6b7d9b">Web · Network · Active Directory</text></g>
+<g transform="translate(620 43)"><circle cx="30" cy="36" r="27" fill="#e0eaff"/><path d="M14 46l13-17 12 9 13-23M15 52h33" stroke="#5474cf" stroke-width="3" fill="none"/><text x="75" y="29" font-size="20" font-weight="700">Detection engineering</text><text x="75" y="57" font-size="14" fill="#6b7d9b">SIEM · Telemetry · Incident response</text></g>
+<rect x="48" y="133" width="1102" height="4" rx="2" fill="#d5ddf4"/><rect x="48" y="133" width="610" height="4" rx="2" fill="url(#accent)" class="beam"/>
+</g></svg>
