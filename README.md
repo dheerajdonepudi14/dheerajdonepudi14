@@ -1,209 +1,205 @@
 <div align="center">
 
-# 🛡️ DHEERAJ DONEPUDI
+<a href="https://dheerajportifolio.vercel.app/">
+  <img src="./assets/orbit-hero.svg" width="100%" alt="Dheeraj Donepudi — engineer, security researcher and builder, illustrated with an animated orbital scene" />
+</a>
 
-### `OFFENSIVE SECURITY` · `PENETRATION TESTING` · `SECURITY RESEARCH`
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=850&lines=Web+Application+Penetration+Tester;Network+Security+%7C+Active+Directory;Security+Automation+with+Python;SOC+%7C+Detection+%7C+Incident+Response;Building+Tools+%7C+Breaking+Systems+%7C+Learning+Daily" alt="Typing animation" />
+**Cybersecurity Engineer in Progress · Security Researcher · Open-Source Builder**
 
-<a href="https://dheerajportifolio.vercel.app/"><img src="https://img.shields.io/badge/🌐%20PORTFOLIO-00FF9C?style=for-the-badge&labelColor=050505"/></a>
-<a href="https://www.linkedin.com/in/dheeraj-donepudi-320145276/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:dheerajdonepudi18@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+*I explore how systems break, how defenders detect it, and how to engineer more resilient software.*
+
+<br/>
+
+<a href="https://dheerajportifolio.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-243B70?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio"/></a>
+<a href="https://www.linkedin.com/in/dheeraj-donepudi-320145276/"><img src="https://img.shields.io/badge/LET'S_CONNECT-476DB7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/dheerajdonepudi14?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_CODE-8297D7?style=for-the-badge&logo=github&logoColor=white" alt="Explore code"/></a>
 
 </div>
 
----
-
-## ⚡ SYSTEM STATUS
+<br/>
 
 <div align="center">
-<img src="./assets/system-status.svg" width="100%" alt="Animated Dheeraj Security Lab system status terminal"/>
+  <a href="#selected-work">SELECTED WORK</a> &nbsp;·&nbsp;
+  <a href="#the-toolkit">THE TOOLKIT</a> &nbsp;·&nbsp;
+  <a href="#experience--learning">EXPERIENCE</a> &nbsp;·&nbsp;
+  <a href="#find-me-online">CONNECT</a>
 </div>
 
-> **I don't just run security tools. I focus on understanding what happens underneath them.**
+<br/>
 
----
+<img src="./assets/focus-strip.svg" width="100%" alt="Offensive security and detection engineering focus areas"/>
 
-## 🧠 ABOUT ME
+## 01 / A little about me
 
-Cybersecurity professional focused on **offensive security, penetration testing, security research and automation**. My work combines hands-on security testing with the ability to build Python-based tools and security-focused applications.
+I’m **Dheeraj Donepudi**, a cybersecurity practitioner and software builder based in India. I work across **penetration testing, security automation, detection engineering, and emerging AI-agent security**.
 
-### 🔥 Core Areas
+I completed a **B.Tech in Computer Science** at VVIT and am pursuing an **M.Tech in Digital Forensics & Cyber Security** at KL University. I previously worked as a **Cyber Security Intern at Hacker School / Cartel Software** (Aug 2025 – Feb 2026).
 
-| Offensive Security | Enterprise / Defensive | Engineering |
-|:---|:---|:---|
-| Web VAPT | SOC Monitoring | Python |
-| Network Pentesting | SIEM / Log Analysis | Flask |
-| OWASP Top 10 | Incident Response | React |
-| Active Directory | Detection Engineering | SQL |
-| Privilege Escalation | Threat Analysis | Bash / PowerShell |
-| Recon & Enumeration | Security Automation | REST APIs |
+What interests me most is turning security concepts into **real, inspectable engineering projects** — from reconnaissance frameworks and SOC labs to Linux desktop security and malware analysis.
 
-<details><summary><b>🔎 My penetration-testing workflow</b></summary><br>`01 RECON` → `02 ENUMERATION` → `03 ATTACK SURFACE` → `04 VULNERABILITY ANALYSIS` → `05 EXPLOITATION` → `06 PRIVILEGE ESCALATION` → `07 POST-EXPLOITATION` → `08 EVIDENCE` → `09 REPORTING`</details>
+> **My approach:** Understand the system. Build a hypothesis. Validate it with evidence. Make the fix measurable.
 
----
+## 02 / Selected work
 
-## ⚔️ SECURITY ARSENAL
+*These are actual repositories from this GitHub account. Project descriptions summarize their stated goals; they are not claims of production deployment or independent security certification.*
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=linux,python,bash,powershell" />
-<br><br>
-<img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SQLmap-111111?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Gobuster-222222?style=for-the-badge"/>
-<br><br>
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
-<img src="https://img.shields.io/badge/IBM%20QRadar-052FAD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wazuh-3B82F6?style=for-the-badge"/>
-<br><br>
-<img src="https://skillicons.dev/icons?i=python,js,react,flask,nodejs,mongodb,mysql,git,github" />
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🪐 [CAPGUARD OS](https://github.com/dheerajdonepudi14/Capguard-os)
+**Security-focused Linux desktop**
 
-## 🚀 SECURITY OPERATIONS — PROJECTS
+A Debian / KDE-based desktop security project exploring firewall controls, intrusion prevention, application isolation, privacy controls, and a unified security dashboard.
 
-<table><tr><td width="50%" valign="top">
+`Linux` `Rust` `nftables` `Desktop Security`
 
-### 🔱 Sudarshana Chakra
-**OSINT Reconnaissance Framework**
+[**Explore the project ↗**](https://github.com/dheerajdonepudi14/Capguard-os)
 
-Python-based intelligence and reconnaissance framework for collecting and correlating publicly available information.
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [AEGIS](https://github.com/dheerajdonepudi14/AEGIS)
+**Attack Surface & Security Intelligence Engine**
+
+An async-first, scope-aware web assessment framework with DNS/HTTP discovery, security-header checks, plugin support, scan history and reports.
+
+`Python` `Reconnaissance` `Web Security` `SQLite`
+
+[**Explore the project ↗**](https://github.com/dheerajdonepudi14/AEGIS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 [Malware Detection](https://github.com/dheerajdonepudi14/malware_detection)
+**Machine learning meets malware analysis**
+
+Research-oriented Windows executable classification using static PE features and machine learning, developed alongside an EDR-inspired application.
+
+`Python` `Machine Learning` `PE Analysis` `Flask`
+
+[**Explore the project ↗**](https://github.com/dheerajdonepudi14/malware_detection)
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 [Real-Time SOC Lab](https://github.com/dheerajdonepudi14/Real-Time-Soc-Lab-1-)
+**Detection and monitoring practice**
+
+An applied lab for developing fluency with event logs, security monitoring, alert investigation and incident-response workflows.
+
+`SOC` `SIEM` `Log Analysis` `Detection`
+
+[**Explore the project ↗**](https://github.com/dheerajdonepudi14/Real-Time-Soc-Lab-1-)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🦅 [Garuda Recon](https://github.com/dheerajdonepudi14/Garuda-Recon-tool)
+**OSINT & reconnaissance tooling**
+
+An exploratory Python project for domain and email intelligence, recon workflows and security automation.
 
 `Python` `OSINT` `Recon` `Automation`
 
-<a href="https://github.com/dheerajdonepudi14/Sudarshana-Chakra-Recon-Tool-">↗ VIEW REPOSITORY</a>
+[**Explore the project ↗**](https://github.com/dheerajdonepudi14/Garuda-Recon-tool)
 
-</td><td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 🦅 Garuda Recon
-**Reconnaissance Framework**
+### ⚡ [More experiments](https://github.com/dheerajdonepudi14?tab=repositories)
+**Security, engineering and prototypes**
 
-Security automation project focused on email/domain intelligence and reconnaissance workflows.
+I also experiment with security labs, web applications, automation utilities and new approaches to controlling AI-agent actions.
 
-`Python` `OSINT` `Domain Intel` `Automation`
+`Research` `Engineering` `Prototyping` `Learning`
 
-<a href="https://github.com/dheerajdonepudi14/Garuda-Recon-tool">↗ VIEW REPOSITORY</a>
+[**See all repositories ↗**](https://github.com/dheerajdonepudi14?tab=repositories)
 
-</td></tr><tr><td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
-### 🛡️ Real-Time SOC Lab
-**SOC / Detection Environment**
-
-Hands-on defensive security lab covering monitoring, logs, security events and investigation workflows.
-
-`SOC` `SIEM` `Detection` `IR`
-
-<a href="https://github.com/dheerajdonepudi14/Real-Time-Soc-Lab-1-">↗ VIEW REPOSITORY</a>
-
-</td><td width="50%" valign="top">
-
-### 🦠 AI Malware Detection — EDR
-**Deep Learning Security System**
-
-DNN-based Windows executable malware classifier using PE features, Flask and real-time analysis.
-
-`Python` `DNN` `PEfile` `Flask` `EDR`
-
-**Reported accuracy: 99%**
-
-</td></tr></table>
-
----
-
-## 🧪 LAB / CTF ACTIVITY
-
-<div align="center"><img src="https://img.shields.io/badge/TRYHACKME-10%2B%20MACHINES-EF2D5E?style=for-the-badge&logo=tryhackme&logoColor=white"/> <img src="https://img.shields.io/badge/HACK%20THE%20BOX-ACTIVE-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></div>
-
-`WEB` · `NETWORK` · `LINUX PRIVESC` · `WINDOWS PRIVESC` · `ACTIVE DIRECTORY`
-
-<details><summary><b>🎯 Current learning path</b></summary><br>**Web → Network → Linux PrivEsc → Windows PrivEsc → Active Directory → Advanced Pentesting → Security Research**</details>
-
----
-
-## 🧩 EXPERIENCE
-
-### Cyber Security Analyst Intern — Cartel Software Pvt. Ltd. / Hacker School
-`Aug 2025 — Feb 2026`
-
-- Web application VAPT against OWASP Top 10
-- SQLi, XSS, IDOR and authentication testing
-- Burp Suite, Nmap, Nessus and Wireshark
-- SOC monitoring and alert analysis
-- Splunk and IBM QRadar
-- Log analysis and event correlation
-- Kali Linux and Metasploit attack simulations
-- Python/Bash automation for reconnaissance, parsing and reporting
-
----
-
-## 🏆 CERTIFICATIONS
-
-<div align="center"><img src="https://img.shields.io/badge/CEH-CERTIFIED%20ETHICAL%20HACKER-EF4444?style=for-the-badge"/> <img src="https://img.shields.io/badge/GOOGLE-CYBERSECURITY-4285F4?style=for-the-badge&logo=google&logoColor=white"/> <img src="https://img.shields.io/badge/FORTINET-CYBERSECURITY-E60012?style=for-the-badge"/> <img src="https://img.shields.io/badge/HSCCP-CYBERSECURITY-111111?style=for-the-badge"/></div>
-
----
-
-## 🎓 EDUCATION
-
-**B.Tech — Computer Science & Engineering (Cybersecurity)**  
-Vasireddy Venkatadri Institute of Technology · `2021 — 2025` · **CGPA 7.5/10**
-
----
-
-## 🖥️ INTERACTIVE TERMINAL
+## 03 / The toolkit
 
 <div align="center">
-<img src="./assets/interactive-terminal.svg" width="100%" alt="Animated Parrot OS style cybersecurity terminal"/>
+
+**Languages & engineering**
+
+<img src="https://skillicons.dev/icons?i=python,bash,js,react,flask,nodejs,linux,docker,git,github&perline=10" alt="Python, Bash, JavaScript, React, Flask, Node.js, Linux, Docker, Git and GitHub"/>
+
+<br/><br/>
+
+**Security disciplines**
+
+<img src="https://img.shields.io/badge/Web%20Application%20Security-305C91?style=flat-square" alt="Web application security"/>
+<img src="https://img.shields.io/badge/Active%20Directory-456BB8?style=flat-square" alt="Active Directory"/>
+<img src="https://img.shields.io/badge/Threat%20Detection-587DCB?style=flat-square" alt="Threat detection"/>
+<img src="https://img.shields.io/badge/Security%20Automation-728BD5?style=flat-square" alt="Security automation"/>
+<img src="https://img.shields.io/badge/AI%20Security-947DD4?style=flat-square" alt="AI security"/>
+
 </div>
 
-> **Terminal simulation:** a visual representation of the security workflow and tools I work with. The commands are illustrative, not an executable shell.
+| Offensive security | Blue team & incident response | Engineering & research |
+| :--- | :--- | :--- |
+| Nmap · Burp Suite · OWASP ZAP | Splunk · IBM QRadar | Python · Bash · JavaScript |
+| Web & API assessment | Log analysis · SIEM | Flask · React · Docker |
+| Network & AD lab practice | MITRE ATT&CK mapping | Linux · Security tooling |
 
----
+## 04 / Experience & learning
 
-## 📊 LIVE GITHUB TELEMETRY
+**Cyber Security Intern — Hacker School (Cartel Software Pvt. Ltd.)** `Aug 2025 – Feb 2026`
 
-<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=dheerajdonepudi14&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=00ff9c&text_color=c9d1d9&icon_color=00ff9c"/> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheerajdonepudi14&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=00ff9c&text_color=c9d1d9"/><br><img width="700" src="https://streak-stats.demolab.com?user=dheerajdonepudi14&theme=transparent&hide_border=true&ring=00ff9c&fire=ff6b35&currStreakLabel=00ff9c&sideLabels=c9d1d9&dates=777777"/></div>
+Worked with web application VAPT, network analysis, security scanning, SOC/SIEM workflows, incident investigation exercises and Python/Bash scripting.
 
----
+**M.Tech — Digital Forensics & Cyber Security**, KL University `in progress`  
+**B.Tech — Computer Science & Engineering**, VVIT `2025`
 
-## 🏆 ACHIEVEMENT MATRIX
+**Current areas of deeper study:** web/API penetration testing, Active Directory security, detection engineering and authorization boundaries for AI agents.
+
+**Certification:** CEH (Certified Ethical Hacker).
+
+## 05 / GitHub activity
 
 <div align="center">
-<img src="./assets/achievement-matrix.svg" width="100%" alt="Animated cybersecurity achievement matrix for Dheeraj Donepudi"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=dheerajdonepudi14&show_icons=true&hide_border=true&theme=transparent&title_color=5b77c7&text_color=526784&icon_color=8c83d9" alt="GitHub profile statistics" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheerajdonepudi14&layout=compact&hide_border=true&theme=transparent&title_color=5b77c7&text_color=526784" alt="Top languages by public repository code" height="165"/>
+
+<br/>
+
+<sub>Stats are generated by third-party services and may occasionally be unavailable. Language counts reflect repositories, not overall proficiency.</sub>
+
 </div>
 
----
-
-## 📈 ACTIVITY STREAM
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=dheerajdonepudi14&bg_color=050505&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" width="100%"/></div>
-
----
-
-## 🗺️ SECURITY TREASURE MAP
+## 06 / Find me online
 
 <div align="center">
-<img src="./assets/security-roadmap.svg" width="100%" alt="Animated pirate treasure map showing Dheeraj's offensive security roadmap"/>
+
+**Want to explore a project, collaborate, or discuss a security engineering problem?**
+
+[**Portfolio**](https://dheerajportifolio.vercel.app/) &nbsp; · &nbsp;
+[**LinkedIn**](https://www.linkedin.com/in/dheeraj-donepudi-320145276/) &nbsp; · &nbsp;
+[**GitHub**](https://github.com/dheerajdonepudi14) &nbsp; · &nbsp;
+[**TryHackMe**](https://tryhackme.com/p/dheerajdonepudi1) &nbsp; · &nbsp;
+[**Hack The Box**](https://app.hackthebox.com/users/2435142)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:dce6ff,50:90b5ef,100:7379c5&section=footer" alt="Soft blue wave footer" width="100%"/>
+
+<sub>Build with intention. Test with evidence. Keep learning.</sub>
+
 </div>
 
-> 🏴‍☠️ **THE TREASURE ISN'T THE ENDPOINT — IT'S THE SKILL YOU BUILD GETTING THERE.**
-
----
-
-## 🔐 SECURITY PRINCIPLES
-
-<details><summary><b>01 — Understand before automating</b></summary>Automation is useful only when you understand the underlying protocol, vulnerability and expected result.</details>
-
-<details><summary><b>02 — Evidence matters</b></summary>A vulnerability without reproducible evidence and clear impact is a weak finding.</details>
-
-<details><summary><b>03 — Think like both attacker and defender</b></summary>Understanding detection, telemetry and response makes offensive testing more realistic.</details>
-
----
-
-## 🌐 CONNECT
-
-<div align="center"><a href="https://dheerajportifolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-00FF9C?style=for-the-badge&labelColor=050505"/></a> <a href="https://www.linkedin.com/in/dheeraj-donepudi-320145276/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="mailto:dheerajdonepudi18@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail"/></a><br><br><img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00ff9c,50:0b1f1a,100:050505&section=footer" width="100%"/><br><b>⚔️ BUILD · BREAK · INVESTIGATE · AUTOMATE · REPEAT</b></div>
+<!--
+GitHub profile READMEs support Markdown, images, and a limited subset of HTML.
+The orbital illustrations use SVG/CSS animation (with a reduced-motion fallback);
+interactive 3D/WebGL experiences belong on the linked standalone portfolio site.
+-->
